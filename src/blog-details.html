@@ -1,0 +1,529 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- Slick -->
+  <link rel="stylesheet" href="assets/css/slick.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Date Range Picker -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader-p"></div>
+</div>
+<!--==================== Preloader End ====================-->
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+<!-- ==================== Header Top Start Here ==================== -->
+<div class="header-top d-lg-block d-none">
+    <div class="container">
+        <div class="top-header-wrapper d-flex flex-wrap justify-content-between align-items-center">    
+            <div class="top-contact">
+                <ul class="contact-list">
+                    <li class="contact-list__item"> <span class="contact-list__item-icon"><i class="fas fa-envelope"></i></span><a href="mailto:" class="contact-list__link"> hello@example.com </a></li>
+                    <li class="contact-list__item"><span class="contact-list__item-icon"><i class="fas fa-phone"></i></span><a href="tel:" class="contact-list__link">  (406) 555 - 0120 - 1478 </a></li>
+                </ul>
+            </div> 
+            <div class="top-button d-flex flex-wrap justify-content-between align-items-center">
+                <ul class="login-registration-list d-flex flex-wrap justify-content-between align-items-center">
+                    <li class="login-registration-list__item"><span class="login-registration-list__icon"><i class="fas fa-user"></i></span><a href="#" class="login-registration-list__link"> Login</a></li>
+                    <li class="login-registration-list__item"><a href="#" class="login-registration-list__link"> Register</a></li>
+                </ul>
+                <div class="language-box">
+                    <select class="select">
+                        <option selected="">English</option>
+                        <option value="1">Bangla</option>
+                        <option value="2">French</option>
+                        <option value="3">Spanish</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ==================== Header Top End Here ==================== -->
+<!-- ==================== Header Start Here ==================== -->
+<header class="header" id="header">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand logo" href="index.html">
+                <img src="assets/images/logo/logo.png" alt="Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <a class="navbar-brand logo" href="#">
+                            <img src="assets/images/logo/logo.png" alt="Logo" class="img-fluid">
+                        </a>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="flight.html">Flight</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3 header-auth-actions">
+                        <div class="dropdown lang-box">
+                            <button class="lang-box-btn" data-bs-toggle="dropdown">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 8.37931H11.5M17 8.37931H14.5M11.5 8.37931H14.5M11.5 8.37931V7M14.5 8.37931C13.9725 10.2656 12.8679 12.0487 11.6071 13.6158M8.39286 17C9.41205 16.0628 10.5631 14.9134 11.6071 13.6158M11.6071 13.6158C10.9643 12.8621 10.0643 11.6426 9.80714 11.0909M11.6071 13.6158L13.5357 15.6207">
+                                    </path>
+                                    <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z">
+                                    </path>
+                                </svg>
+                                <span class="text">English</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/en.png" alt="img">
+                                        </div>
+                                        <span class="text">English</span>
+                                    </a>
+                                </li>
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/in.png" alt="img">
+                                        </div>
+                                        <span class="text">Hindi</span>
+                                    </a>
+                                </li>
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/bn.png" alt="img">
+                                        </div>
+                                        <span class="text">Bangla</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="login.html" class="btn btn--base">
+                           <i class="fa-regular fa-user"></i>
+                            Crate Account
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- ==================== Header End Here ==================== -->
+<main>
+    <!-- ==================== Breadcrumb Start Here ==================== -->
+<section class="breadcrumb py-120">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="breadcrumb__wrapper">
+                    <h2 class="breadcrumb__title"> Blog Details</h2>
+                    <ul class="breadcrumb__list">
+                        <li class="breadcrumb__item"><a href="index.html" class="breadcrumb__link"> <i class="las la-home"></i> Home</a> </li>
+                        <li class="breadcrumb__item"><i class="fas fa-arrow-right"></i></li>
+                        <li class="breadcrumb__item"> <span class="breadcrumb__item-text"> Blog Details </span> </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== Breadcrumb End Here ==================== -->
+
+    <!-- ==================== Blog Start Here ==================== -->
+    <section class="blog-detials py-120">
+        <div class="container">
+            <div class="row gy-5 justify-content-center">
+                <div class="col-xl-9 col-lg-8">
+                    <div class="blog-details">
+                        <div class="blog-details__thumb">
+                            <img src="assets/images/thumbs/blog-img-01.png" class="fit-image" alt="">
+                        </div>
+                        <div class="blog-details__content">
+                            <span class="blog-item__date mb-2"><span class="blog-item__date-icon"><i class="las la-clock"></i></span> 26 June, 2022</span>
+                            <h3 class="blog-details__title"> What Is Cryptocurrency Mining? </h3>
+                            <p class="blog-details__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                atque excepturi cupiditate soluta nisi aperiam illum maxime dolorum. Impedit, quibusdam.
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis atque excepturi cupiditate
+                                soluta nisi aperiam illum maxime dolorum. Impedit, quibipsum dolor sit amet consectetur
+                                adipisicing elit. Quis atque excepturi cupiditate soluta nisi aperiam illum maxime
+                                dolorum.
+                                Impedit, quibusdam. Lorem ipsum orem ipsum dolor sit amet consectetur adipisicing elit.
+                                Quis
+                                atque excepturi cupiditate soluta nisi aperiam illum maxime dolorum. Impedit, quibusdam.
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis atque excepturi cupiditate
+                                soluta nisi aperiam illum maxime dolorum. Impedit, quibusdam.</p>
+                            <div class="quote-text">
+                                <p class="quote-text__desc">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                                    Quod
+                                    quibusdam ea aut officiis iure officia nostrum quas, molestias minus. Molestiae
+                                    blanditiis doloribus dolor vel ex quibusdam, explicabo distinctio tenetur nam
+                                    nostrum
+                                    corrupti vero, pariatur consectetur eveniet odio aliquid quos fuga nihil deserunt!
+                                    Corporis quisquam, magnam doloremque fugit quasi, quae quo totam error sunt, ab
+                                    nostrum
+                                    similique velit laudantium iure quas.</p>
+                            </div>
+                            <p class="blog-details__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis
+                                atque excepturi cupiditate soluta nisi aperiam illum maxime dolorum. Impedit, quiLorem
+                                ipsum
+                                dolor sit amet consectetur adipisicing elit. Quis atque excepturi cupiditate soluta nisi
+                                aperiam illum maxime dolorum. Impedit, quibusdam. Lorem ipsum dolor sit amet consectetur
+                                adipisicing elit. Quis atque excepturi cupiditate soluta nisi aperiam illum maxime
+                                dolorum.
+                                Impedit, quibusdam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis atque
+                                excepturi cupiditate soluta nisi aperiam illum maxime dolorum. Impedit, quibusdam.
+                                &gt;Lorem
+                                it. Quis atque excepturi cupiditate soluta nisi aperiam illum maxime dolorum. Impedit,
+                                quibusdam. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis atque excepturi
+                                cupiditate soluta nisi aperiam illum maxime dolorum. Impedit, quibusdam.</p>
+
+                            <div class="blog-details__share mt-4 d-flex align-items-center flex-wrap">
+                                <h5 class="social-share__title mb-0 me-sm-3 me-1 d-inline-block">Share This</h5>
+                                <ul class="social-list">
+                                    <li class="social-list__item"><a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fab fa-facebook-f"></i></a>
+                                    </li>
+                                    <li class="social-list__item"><a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fab fa-twitter"></i></a>
+                                    </li>
+                                    <li class="social-list__item"><a href="https://www.linkedin.com" class="social-list__link flex-center"> <i class="fab fa-linkedin-in"></i></a>
+                                    </li>
+                                    <li class="social-list__item"><a href="https://www.pinterest.com" class="social-list__link flex-center"> <i class="fab fa-instagram"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Comments Start -->
+                            <div class="col-lg-12 pt-5">
+                                <h5 class="details-subtitle mb-4">02 COMMENTS</h5>
+                                <ul class="comment-list">
+                                    <li class="comment-list__item d-flex flex-wrap">
+                                        <div class="comment-list__thumb">
+                                            <img src="assets/images/thumbs/team-03.jpg" class="fit-image" alt="">
+                                        </div>
+                                        <div class="comment-list__content">
+                                            <h5 class="comment-list__name">Leslie Alexander</h5>
+                                            <span class="comment-list__time"> <span class="comment-list__time-icon"><i class="far fa-clock"></i></span> 05 min ago </span>
+                                            <p class="comment-list__desc">"I'm in a HARD to arrive at area. In a real
+                                                sense
+                                                at the lower part of a gorge, mountains on one or the other side of me,
+                                                encompassed by tall trees. The real estate professional who sold me the
+                                                property said Internet would be difficult to get. </p>
+                                            <div class="comment-list__reply">
+                                                <a class="comment-list__reply-text" href="#comment-box"> Reply <span class="comment-list__reply-icon"> <i class="fas fa-reply"></i></span></a>
+                                            </div>
+                                        </div>
+                                        <ul class="comment-list style-right">
+                                            <li class="comment-list__item d-flex flex-wrap">
+                                                <div class="comment-list__thumb">
+                                                    <img src="assets/images/thumbs/team-02.jpg" class="fit-image" alt="">
+                                                </div>
+                                                <div class="comment-list__content">
+                                                    <h5 class="comment-list__name">Esther Howard</h5>
+                                                    <span class="comment-list__time"> <span class="comment-list__time-icon"><i class="far fa-clock"></i></span> 05 min ago </span>
+                                                    <p class="comment-list__desc">"Thanks, our service has been
+                                                        restored!
+                                                        Thanks for the frequent updates throughout the outage, and thank
+                                                        your crew for their hard work in restoring service." </p>
+                                                    <div class="comment-list__reply">
+                                                        <a class="comment-list__reply-text" href="#comment-box"> Reply
+                                                            <span class="comment-list__reply-icon"> <i class="fas fa-reply"></i></span></a>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="comment-list__item d-flex flex-wrap">
+                                        <div class="comment-list__thumb">
+                                            <img src="assets/images/thumbs/team-01.jpg" class="fit-image" alt="">
+                                        </div>
+                                        <div class="comment-list__content">
+                                            <h5 class="comment-list__name">John Doe</h5>
+                                            <span class="comment-list__time"> <span class="comment-list__time-icon"><i class="far fa-clock"></i></span> 05 min ago </span>
+                                            <p class="comment-list__desc">"I had AT&amp;T DSL for many years; it was
+                                                adequate for my use but too many disconnections, especially when I
+                                                connected
+                                                to my remote office computer. Switched over to Oasis last July.</p>
+                                            <div class="comment-list__reply">
+                                                <a class="comment-list__reply-text" href="#comment-box"> Reply <span class="comment-list__reply-icon"> <i class="fas fa-reply"></i></span></a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- Comments End -->
+
+                            <!-- Comments Form Start -->
+                            <div class="contact-form pt-2" id="comment-box">
+                                <h3 class="contact__title"> Leave a Reply </h3>
+                                <form action="#" autocomplete="off">
+                                    <div class="row">
+                                        <div class="col-sm-6">
+                                            <input type="text" class="form--control" placeholder="First Name">
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <div class="form-group">
+                                                <input type="text" class="form--control" placeholder="Last Name">
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <div class="form-group">
+                                                <input type="text" class="form--control" placeholder="User Name">
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <div class="form-group">
+                                                <input type="email" class="form--control" placeholder="Email Address">
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-12">
+                                            <div class="form-group">
+                                                <textarea class="form--control" placeholder="Your Message"></textarea>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-12">
+                                            <div class="form-group">
+                                                <button class="btn btn--base"> Send Message </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <!-- Comment Form End -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4">
+                    <!-- ============================= Blog Details Sidebar Start ======================== -->
+<div class="blog-sidebar-wrapper">
+    <div class="blog-sidebar">
+        <h5 class="blog-sidebar__title"> Search </h5>
+        <form action="#" autocomplete="off">
+            <div class="search-box w-100">
+                <input type="text" class="form--control" placeholder="Search...">
+                <button type="submit" class="search-box__button"><i class="fas fa-search"></i></button>
+            </div>
+        </form>
+    </div>
+    <div class="blog-sidebar">
+        <h5 class="blog-sidebar__title"> Categories </h5>
+        <ul class="text-list style-category">
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Bicoin</a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Ethirium</a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Metaverse </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Dogecoin </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Vertcoin </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Dash </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Monacoin </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Aeternity </a></li>
+        </ul>
+    </div>
+    <div class="blog-sidebar">
+        <h5 class="blog-sidebar__title"> Latest Blog </h5>
+        <div class="latest-blog">
+            <div class="latest-blog__thumb">
+                <a href="blog-details.html"> <img src="assets/images/thumbs/blog-img-01.png" class="fit-image" alt=""></a>
+            </div>
+            <div class="latest-blog__content">
+                <h6 class="latest-blog__title"><a href="blog-details.html">Lorem ipsum dolor sit amet.</a></h6>
+                <span class="latest-blog__date fs-13">June 23 202</span>
+            </div>
+        </div>
+        <div class="latest-blog">
+            <div class="latest-blog__thumb">
+                <a href="blog-details.html"> <img src="assets/images/thumbs/blog-img-02.png" class="fit-image" alt=""></a>
+            </div>
+            <div class="latest-blog__content">
+                <h6 class="latest-blog__title"><a href="blog-details.html">Lorem ipsum dolor sit amet.</a></h6>
+                <span class="latest-blog__date fs-13">June 23 202</span>
+            </div>
+        </div>
+        <div class="latest-blog">
+            <div class="latest-blog__thumb">
+                <a href="blog-details.html"> <img src="assets/images/thumbs/blog-img-03.png" class="fit-image" alt=""></a>
+            </div>
+            <div class="latest-blog__content">
+                <h6 class="latest-blog__title"><a href="blog-details.html">Lorem ipsum dolor sit amet.</a></h6>
+                <span class="latest-blog__date fs-13">June 23 202</span>
+            </div>
+        </div>
+    </div>
+    <div class="blog-sidebar">
+        <h5 class="blog-sidebar__title"> Popular Tags </h5>
+        <ul class="text-list style-tag">
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Bicoin</a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link active">Ethirium</a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Metaverse </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Dogecoin </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Vertcoin </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Dash </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Monacoin </a></li>
+            <li class="text-list__item"><a href="blog.html" class="text-list__link">Aeternity </a></li>
+        </ul>
+    </div>
+</div>
+<!-- ============================= Blog Details Sidebar End ======================== -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== Blog End Here ==================== -->
+</main>
+<!-- Footer -->
+<!-- ==================== Footer Start Here ==================== -->
+<footer class="footer-area">
+    <div class="pb-40 pt-120">
+        <div class="container">
+            <div class="row justify-content-center gy-5">
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item">
+                        <div class="footer-item__logo">
+                            <a href="index.html"> <img src="assets/images/logo/logo.png" alt=""></a>
+                        </div>
+                        <p class="footer-item__desc">
+                            We've crafted a dynamic platform where your time and clicks transform into real rewards.
+                            Whether you're a newcomer looking to dip your toes into the world of online earnings
+                            or an experienced pro seeking.
+                        </p>
+
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h2 class="footer-item__title">Useful Link</h2>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item"><a href="index.html" class="footer-menu__link">Home </a></li>
+                            <li class="footer-menu__item"><a href="about.html" class="footer-menu__link">About Us </a>
+                            </li>
+                            <li class="footer-menu__item"><a href="products.html" class="footer-menu__link">Products
+                                </a></li>
+                            <li class="footer-menu__item"><a href="blog.html" class="footer-menu__link">Blog</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="col-xl-2 col-md-6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h2 class="footer-item__title">Use Case</h2>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a href="contact.html" class="footer-menu__link">Contact</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Privacy Policy</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Terms of Service</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Security Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item newsletter-footer ms-xl-5">
+                        <h2 class="footer-item__title">Subscribe news latter</h2>
+                        <span class="footer-item__desc">Subscribe to our newsletter to receive the latest news and
+                            updates.</span>
+                        <form action="#" class="newsletter-form">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control" placeholder="Search...">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                        <i class="fs-12 mt-2 text--white opacity-75">We respect your privacy. No spam ever.</i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer Top End-->
+    <div class="footer-branding">
+        FLY Book
+    </div>
+    <!-- bottom Footer -->
+    <div class="container">
+        <div class="bottom-footer d-flex flex-wrap gap-4 align-items-center justify-content-between">
+            <p class="bottom-footer-text"> Copyright © 2026. All Rights Reserved By FlyBook</p>
+            <ul class="social-list">
+                <li class="social-list__item"><a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fab fa-facebook-f"></i></a> </li>
+                <li class="social-list__item"><a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fa-brands fa-x-twitter"></i></a></li>
+                <li class="social-list__item"><a href="https://www.linkedin.com" class="social-list__link flex-center">
+                        <i class="fab fa-linkedin-in"></i></a></li>
+                <li class="social-list__item"><a href="https://www.pinterest.com" class="social-list__link flex-center">
+                        <i class="fab fa-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+</footer>
+<!-- ==================== Footer End Here ==================== -->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Slick js -->
+<script src="assets/js/slick.min.js"></script>
+<!-- Odometer js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Viewport js -->
+<script src="assets/js/viewport.jquery.js"></script>
+<!-- Moment js -->
+<script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
+<!-- Date Range Picker js -->
+<script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+
+ <!-- main js -->
+ <script src="assets/js/main.js"></script>
+
+
+</body></html>

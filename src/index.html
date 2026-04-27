@@ -1,0 +1,651 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- Slick -->
+  <link rel="stylesheet" href="assets/css/slick.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Date Range Picker -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader-p"></div>
+</div>
+<!--==================== Preloader End ====================-->
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+ 
+<!-- ==================== Header Start Here ==================== -->
+<header class="header" id="header">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand logo" href="index.html">
+                <img src="assets/images/logo/logo.png" alt="Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <a class="navbar-brand logo" href="#">
+                            <img src="assets/images/logo/logo.png" alt="Logo" class="img-fluid">
+                        </a>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="flight.html">Flight</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3 header-auth-actions">
+                        <div class="dropdown lang-box">
+                            <button class="lang-box-btn" data-bs-toggle="dropdown">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 8.37931H11.5M17 8.37931H14.5M11.5 8.37931H14.5M11.5 8.37931V7M14.5 8.37931C13.9725 10.2656 12.8679 12.0487 11.6071 13.6158M8.39286 17C9.41205 16.0628 10.5631 14.9134 11.6071 13.6158M11.6071 13.6158C10.9643 12.8621 10.0643 11.6426 9.80714 11.0909M11.6071 13.6158L13.5357 15.6207">
+                                    </path>
+                                    <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z">
+                                    </path>
+                                </svg>
+                                <span class="text">English</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/en.png" alt="img">
+                                        </div>
+                                        <span class="text">English</span>
+                                    </a>
+                                </li>
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/in.png" alt="img">
+                                        </div>
+                                        <span class="text">Hindi</span>
+                                    </a>
+                                </li>
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/bn.png" alt="img">
+                                        </div>
+                                        <span class="text">Bangla</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="login.html" class="btn btn--base">
+                           <i class="fa-regular fa-user"></i>
+                            Crate Account
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- ==================== Header End Here ==================== -->
+<main>
+    <!--========================== Banner Section Start ==========================-->
+<section class="banner-section bg-img" data-background-image="assets/images/thumbs/banner-bg.jpg">
+    <div class="container">
+        <div class="row align-items-end">
+            <div class="col-lg-5">
+                <div class="banner-content">
+                    <h1 class="banner-content__title">
+                        Find the Best Flight Deals from 500+ Airlines
+                    </h1>
+                    <ul class="banner-content__list">
+                        <li><a href="#">Compare</a></li>
+                        <li><a href="#">Choose</a></li>
+                        <li><a href="#">Go</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="banner-img">
+                    <img src="assets/images/thumbs/flight.png" alt="Flight">
+                    <div class="banner-tag">
+                        <span>Save $100s on Flight</span>
+                        <span>Book your holiday today</span>
+                        <span>Best price guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flight-search-card mt-80">
+            <div class="flight-tab">
+                <button type="button" class="flight-tab-btn active" data-tab-target="return">Return</button>
+                <button type="button" class="flight-tab-btn" data-tab-target="one-way">One Way</button>
+                <button type="button" class="flight-tab-btn" data-tab-target="multi-city">Multi City</button>
+            </div>
+            <div class="flight-search-card-content">
+                <form action="#" class="flight-search-from">
+                    <div class="flight-search-grid">
+                        <label for="from" class="flight-field flight-location-field">
+                            <span class="flight-field__label">Traveling From</span>
+                            <button class="flight-field-trigger" type="button" data-dropdown-target="from">
+                                <span class="flight-field__icon"><i class="fa-solid fa-plane-departure"></i></span>
+                                <span class="flight-field__content">
+                                    <span class="flight-field__value flight-city">Dhaka</span>
+                                    <span class="flight-field__sub flight-route">DAC | Hazrat Shahjalal International
+                                        Airport</span>
+                                </span>
+                            </button>
+                            <div class="flight-location-dropdown" data-dropdown="from">
+                                <div class="flight-location-search">
+                                    <input type="text" class="flight-airport-search" placeholder="Search....">
+                                </div>
+                                <div class="flight-airport-list">
+                                    <button type="button" class="flight-airport-option" data-city="Dhaka" data-code="DAC" data-airport="Hazrat Shahjalal International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Dhaka</span>
+                                            <span class="flight-airport-option__airport">Hazrat Shahjalal International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">DAC</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Cox's Bazar" data-code="CXB" data-airport="Cox's Bazar Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Cox's Bazar</span>
+                                            <span class="flight-airport-option__airport">Cox's Bazar Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CXB</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Jessore" data-code="JSR" data-airport="Jessore Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Jessore</span>
+                                            <span class="flight-airport-option__airport">Jessore Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">JSR</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Chittagong" data-code="CGP" data-airport="Shah Amanat International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Chittagong</span>
+                                            <span class="flight-airport-option__airport">Shah Amanat International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CGP</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Saidpur" data-code="SPD" data-airport="Saidpur Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Saidpur</span>
+                                            <span class="flight-airport-option__airport">Saidpur Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">SPD</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Sylhet" data-code="ZYL" data-airport="Osmani International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Sylhet</span>
+                                            <span class="flight-airport-option__airport">Osmani International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">ZYL</span>
+                                    </button>
+                                </div>
+                                <p class="flight-airport-empty d-none">No airport found</p>
+                            </div>
+                        </label>
+
+                        <button type="button" class="flight-swap-btn" aria-label="Swap route">
+                            <i class="fa-solid fa-right-left"></i>
+                        </button>
+
+                        <div class="flight-field flight-location-field">
+                            <span class="flight-field__label">Traveling To</span>
+                            <button class="flight-field-trigger" type="button" data-dropdown-target="to">
+                                <span class="flight-field__icon"><i class="fa-solid fa-plane-arrival"></i></span>
+                                <span class="flight-field__content">
+                                    <span class="flight-field__value flight-city">Cox's Bazar</span>
+                                    <span class="flight-field__sub flight-route">CXB | Cox's Bazar Airport</span>
+                                </span>
+                            </button>
+                            <div class="flight-location-dropdown" data-dropdown="to">
+                                <div class="flight-location-search">
+                                    <input type="text" class="flight-airport-search" placeholder="Search....">
+                                </div>
+                                <div class="flight-airport-list">
+                                    <button type="button" class="flight-airport-option" data-city="Cox's Bazar" data-code="CXB" data-airport="Cox's Bazar Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Cox's Bazar</span>
+                                            <span class="flight-airport-option__airport">Cox's Bazar Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CXB</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Dhaka" data-code="DAC" data-airport="Hazrat Shahjalal International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Dhaka</span>
+                                            <span class="flight-airport-option__airport">Hazrat Shahjalal International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">DAC</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Jessore" data-code="JSR" data-airport="Jessore Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Jessore</span>
+                                            <span class="flight-airport-option__airport">Jessore Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">JSR</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Chittagong" data-code="CGP" data-airport="Shah Amanat International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Chittagong</span>
+                                            <span class="flight-airport-option__airport">Shah Amanat International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CGP</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Saidpur" data-code="SPD" data-airport="Saidpur Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Saidpur</span>
+                                            <span class="flight-airport-option__airport">Saidpur Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">SPD</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Sylhet" data-code="ZYL" data-airport="Osmani International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Sylhet</span>
+                                            <span class="flight-airport-option__airport">Osmani International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">ZYL</span>
+                                    </button>
+                                </div>
+                                <p class="flight-airport-empty d-none">No airport found</p>
+                            </div>
+                        </div>
+
+                        <div class="flight-field flight-field-static flight-date-field">
+                            <span class="flight-field__label">Return Date</span>
+                            <button type="button" class="flight-field-view flight-date-trigger" aria-label="Open return date calendar">
+                                <span class="flight-field__icon"><i class="fa-regular fa-calendar-days"></i></span>
+                                <span class="flight-field__content flight-date-content" data-date-role="depart">
+                                    <span class="flight-field__value flight-date-value">03 Aug '26</span>
+                                    <span class="flight-field__sub flight-date-day">Monday</span>
+                                </span>
+                                <span class="flight-field__content flight-date-content" data-date-role="return">
+                                    <span class="flight-field__value flight-date-value">08 Aug '26</span>
+                                    <span class="flight-field__sub flight-date-day">Monday</span>
+                                </span>
+                            </button>
+                            <input type="text" class="flight-daterange-input" value="2026-08-03|2026-08-03" readonly="">
+                        </div>
+
+                        <div class="flight-field flight-field-static flight-traveler-field">
+                            <span class="flight-field__label">Traveler, Class</span>
+                            <button type="button" class="flight-field-view flight-traveler-trigger" aria-label="Open traveler and class options">
+                                <span class="flight-field__icon"><i class="fa-regular fa-user"></i></span>
+                                <span class="flight-field__content">
+                                    <span class="flight-field__value flight-traveler-total">1 Traveler</span>
+                                    <span class="flight-field__sub flight-traveler-class-value">Economy</span>
+                                </span>
+                            </button>
+                            <div class="flight-traveler-dropdown">
+                                <div class="flight-traveler-row">
+                                    <div class="flight-traveler-row__info">
+                                        <span class="flight-traveler-row__title">Adult</span>
+                                        <span class="flight-traveler-row__sub">12 years and above</span>
+                                    </div>
+                                    <div class="flight-traveler-stepper">
+                                        <button type="button" class="flight-traveler-stepper__btn" data-traveler-role="adult" data-action="decrease"><i class="fa-solid fa-minus"></i></button>
+                                        <span class="flight-traveler-stepper__count" data-traveler-count="adult">1</span>
+                                        <button type="button" class="flight-traveler-stepper__btn" data-traveler-role="adult" data-action="increase"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="flight-traveler-row">
+                                    <div class="flight-traveler-row__info">
+                                        <span class="flight-traveler-row__title">Children</span>
+                                        <span class="flight-traveler-row__sub">2-11 years</span>
+                                    </div>
+                                    <div class="flight-traveler-stepper">
+                                        <button type="button" class="flight-traveler-stepper__btn" data-traveler-role="children" data-action="decrease"><i class="fa-solid fa-minus"></i></button>
+                                        <span class="flight-traveler-stepper__count" data-traveler-count="children">0</span>
+                                        <button type="button" class="flight-traveler-stepper__btn" data-traveler-role="children" data-action="increase"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="flight-traveler-row">
+                                    <div class="flight-traveler-row__info">
+                                        <span class="flight-traveler-row__title">Infant</span>
+                                        <span class="flight-traveler-row__sub">Below 2 years</span>
+                                    </div>
+                                    <div class="flight-traveler-stepper">
+                                        <button type="button" class="flight-traveler-stepper__btn" data-traveler-role="infant" data-action="decrease"><i class="fa-solid fa-minus"></i></button>
+                                        <span class="flight-traveler-stepper__count" data-traveler-count="infant">0</span>
+                                        <button type="button" class="flight-traveler-stepper__btn" data-traveler-role="infant" data-action="increase"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="flight-traveler-class">
+                                    <span class="flight-traveler-class__title">Class</span>
+                                    <div class="flight-traveler-class__options">
+                                        <label class="flight-traveler-class__option">
+                                            <input type="radio" name="flight-class" value="Economy" checked="">
+                                            <span>Economy</span>
+                                        </label>
+                                        <label class="flight-traveler-class__option">
+                                            <input type="radio" name="flight-class" value="Business">
+                                            <span>Business</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flight-search-action">
+                        <button type="button" class="btn btn--base flight-search-btn">
+                            <i class="fa-solid fa-magnifying-glass"></i> Explore Flights
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Banner Section End ==========================--> 
+    <!--==========================  Top-destinations Section Start  ==========================-->
+<section class="top-destinations-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-12">
+                <!-- Section Heading -->
+                <div class="section-heading">
+                    <span class="section-heading__section-name">Destinations</span>
+                    <span class="dest-section-badge">
+                        <i class="fa-solid fa-location-dot"></i> Popular Routes
+                    </span>
+                    <h2 class="section-heading__title">
+                        Top <span class="gradient-text">Destinations</span>
+                    </h2>
+                    <p class="section-heading__desc">
+                        Discover our most sought-after routes — handpicked for travellers who crave extraordinary
+                        experiences at unbeatable prices.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xl-12">
+                <!-- Filter Tabs -->
+                <div class="dest-filter-tabs">
+                    <button class="dest-filter-btn active" data-dest-filter="all">All</button>
+                    <button class="dest-filter-btn" data-dest-filter="asia">Asia</button>
+                    <button class="dest-filter-btn" data-dest-filter="europe">Europe</button>
+                    <button class="dest-filter-btn" data-dest-filter="middle-east">Middle East</button>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xl-12">
+                <!-- Destination Cards Grid -->
+                <div class="dest-grid" id="destGrid">
+
+                    <!-- Card: Dubai -->
+                    <div class="dest-card" data-dest-category="middle-east">
+                        <div class="dest-card__img-wrap">
+                            <img src="assets/images/destinations/dubai.jpg" alt="Dubai" class="dest-card__img">
+                            <div class="dest-card__overlay"></div>
+                            <span class="dest-card__badge">
+                                <i class="fa-solid fa-fire-flame-curved"></i> Trending
+                            </span>
+                            <div class="dest-card__tag-row">
+                                <span class="dest-card__tag"><i class="fa-solid fa-sun"></i> 2h Non-Stop</span>
+                                <span class="dest-card__tag"><i class="fa-solid fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+                        <div class="dest-card__body">
+                            <div class="dest-card__location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span class="dest-card__country">United Arab Emirates</span>
+                            </div>
+                            <h3 class="dest-card__city">Dubai</h3>
+                            <p class="dest-card__highlight">
+                                Soar over the Burj Khalifa, sail the Marina, and lose yourself in the grandeur of the
+                                world's most futuristic skyline.
+                            </p>
+                            <div class="dest-card__footer">
+                                <div class="dest-card__price-wrap">
+                                    <span class="dest-card__price-label">From</span>
+                                    <span class="dest-card__price">$299</span>
+                                    <span class="dest-card__price-per">/ person</span>
+                                </div>
+                                <a href="#" class="btn btn--base dest-card__btn">
+                                    <i class="fa-solid fa-plane-departure"></i> Book Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card: London -->
+                    <div class="dest-card" data-dest-category="europe">
+                        <div class="dest-card__img-wrap">
+                            <img src="assets/images/destinations/london.jpg" alt="London" class="dest-card__img">
+                            <div class="dest-card__overlay"></div>
+                            <span class="dest-card__badge dest-card__badge--purple">
+                                <i class="fa-solid fa-crown"></i> Premium
+                            </span>
+                            <div class="dest-card__tag-row">
+                                <span class="dest-card__tag"><i class="fa-solid fa-clock"></i> 7h 30m</span>
+                                <span class="dest-card__tag"><i class="fa-solid fa-star"></i> 4.8</span>
+                            </div>
+                        </div>
+                        <div class="dest-card__body">
+                            <div class="dest-card__location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span class="dest-card__country">United Kingdom</span>
+                            </div>
+                            <h3 class="dest-card__city">London</h3>
+                            <p class="dest-card__highlight">
+                                Walk across Tower Bridge, explore the British Museum, and sip tea while watching the
+                                Thames drift by.
+                            </p>
+                            <div class="dest-card__footer">
+                                <div class="dest-card__price-wrap">
+                                    <span class="dest-card__price-label">From</span>
+                                    <span class="dest-card__price">$549</span>
+                                    <span class="dest-card__price-per">/ person</span>
+                                </div>
+                                <a href="#" class="btn btn--base dest-card__btn">
+                                    <i class="fa-solid fa-plane-departure"></i> Book Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card: Istanbul -->
+                    <div class="dest-card" data-dest-category="europe">
+                        <div class="dest-card__img-wrap">
+                            <img src="assets/images/destinations/istanbul.jpg" alt="Istanbul" class="dest-card__img">
+                            <div class="dest-card__overlay"></div>
+                            <span class="dest-card__badge dest-card__badge--orange">
+                                <i class="fa-solid fa-bolt"></i> Best Deal
+                            </span>
+                            <div class="dest-card__tag-row">
+                                <span class="dest-card__tag"><i class="fa-solid fa-clock"></i> 4h 45m</span>
+                                <span class="dest-card__tag"><i class="fa-solid fa-star"></i> 4.7</span>
+                            </div>
+                        </div>
+                        <div class="dest-card__body">
+                            <div class="dest-card__location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span class="dest-card__country">Türkiye</span>
+                            </div>
+                            <h3 class="dest-card__city">Istanbul</h3>
+                            <p class="dest-card__highlight">
+                                Where East meets West — experience the Blue Mosque, Grand Bazaar spice trails, and
+                                Bosphorus sunset cruises.
+                            </p>
+                            <div class="dest-card__footer">
+                                <div class="dest-card__price-wrap">
+                                    <span class="dest-card__price-label">From</span>
+                                    <span class="dest-card__price">$389</span>
+                                    <span class="dest-card__price-per">/ person</span>
+                                </div>
+                                <a href="#" class="btn btn--base dest-card__btn">
+                                    <i class="fa-solid fa-plane-departure"></i> Book Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+</div></div></section>
+<!--==========================  Top-destinations Section End  ==========================-->
+</main>
+<!-- Footer -->
+<!-- ==================== Footer Start Here ==================== -->
+<footer class="footer-area">
+    <div class="pb-40 pt-120">
+        <div class="container">
+            <div class="row justify-content-center gy-5">
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item">
+                        <div class="footer-item__logo">
+                            <a href="index.html"> <img src="assets/images/logo/logo.png" alt=""></a>
+                        </div>
+                        <p class="footer-item__desc">
+                            We've crafted a dynamic platform where your time and clicks transform into real rewards.
+                            Whether you're a newcomer looking to dip your toes into the world of online earnings
+                            or an experienced pro seeking.
+                        </p>
+
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h2 class="footer-item__title">Useful Link</h2>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item"><a href="index.html" class="footer-menu__link">Home </a></li>
+                            <li class="footer-menu__item"><a href="about.html" class="footer-menu__link">About Us </a>
+                            </li>
+                            <li class="footer-menu__item"><a href="products.html" class="footer-menu__link">Products
+                                </a></li>
+                            <li class="footer-menu__item"><a href="blog.html" class="footer-menu__link">Blog</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="col-xl-2 col-md-6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h2 class="footer-item__title">Use Case</h2>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a href="contact.html" class="footer-menu__link">Contact</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Privacy Policy</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Terms of Service</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Security Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item newsletter-footer ms-xl-5">
+                        <h2 class="footer-item__title">Subscribe news latter</h2>
+                        <span class="footer-item__desc">Subscribe to our newsletter to receive the latest news and
+                            updates.</span>
+                        <form action="#" class="newsletter-form">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control" placeholder="Search...">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                        <i class="fs-12 mt-2 text--white opacity-75">We respect your privacy. No spam ever.</i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer Top End-->
+    <div class="footer-branding">
+        FLY Book
+    </div>
+    <!-- bottom Footer -->
+    <div class="container">
+        <div class="bottom-footer d-flex flex-wrap gap-4 align-items-center justify-content-between">
+            <p class="bottom-footer-text"> Copyright © 2026. All Rights Reserved By FlyBook</p>
+            <ul class="social-list">
+                <li class="social-list__item"><a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fab fa-facebook-f"></i></a> </li>
+                <li class="social-list__item"><a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fa-brands fa-x-twitter"></i></a></li>
+                <li class="social-list__item"><a href="https://www.linkedin.com" class="social-list__link flex-center">
+                        <i class="fab fa-linkedin-in"></i></a></li>
+                <li class="social-list__item"><a href="https://www.pinterest.com" class="social-list__link flex-center">
+                        <i class="fab fa-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+</footer>
+<!-- ==================== Footer End Here ==================== -->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Slick js -->
+<script src="assets/js/slick.min.js"></script>
+<!-- Odometer js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Viewport js -->
+<script src="assets/js/viewport.jquery.js"></script>
+<!-- Moment js -->
+<script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
+<!-- Date Range Picker js -->
+<script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+
+ <!-- main js -->
+ <script src="assets/js/main.js"></script>
+
+
+</body></html>

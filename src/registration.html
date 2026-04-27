@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- Slick -->
+  <link rel="stylesheet" href="assets/css/slick.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Date Range Picker -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader-p"></div>
+</div>
+<!--==================== Preloader End ====================-->
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+<!-- ==================== Header Top Start Here ==================== -->
+<div class="header-top d-lg-block d-none">
+    <div class="container">
+        <div class="top-header-wrapper d-flex flex-wrap justify-content-between align-items-center">    
+            <div class="top-contact">
+                <ul class="contact-list">
+                    <li class="contact-list__item"> <span class="contact-list__item-icon"><i class="fas fa-envelope"></i></span><a href="mailto:" class="contact-list__link"> hello@example.com </a></li>
+                    <li class="contact-list__item"><span class="contact-list__item-icon"><i class="fas fa-phone"></i></span><a href="tel:" class="contact-list__link">  (406) 555 - 0120 - 1478 </a></li>
+                </ul>
+            </div> 
+            <div class="top-button d-flex flex-wrap justify-content-between align-items-center">
+                <ul class="login-registration-list d-flex flex-wrap justify-content-between align-items-center">
+                    <li class="login-registration-list__item"><span class="login-registration-list__icon"><i class="fas fa-user"></i></span><a href="#" class="login-registration-list__link"> Login</a></li>
+                    <li class="login-registration-list__item"><a href="#" class="login-registration-list__link"> Register</a></li>
+                </ul>
+                <div class="language-box">
+                    <select class="select">
+                        <option selected="">English</option>
+                        <option value="1">Bangla</option>
+                        <option value="2">French</option>
+                        <option value="3">Spanish</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ==================== Header Top End Here ==================== -->
+<!-- ==================== Header Start Here ==================== -->
+<header class="header" id="header">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand logo" href="index.html">
+                <img src="assets/images/logo/logo.png" alt="Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <a class="navbar-brand logo" href="#">
+                            <img src="assets/images/logo/logo.png" alt="Logo" class="img-fluid">
+                        </a>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="flight.html">Flight</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3 header-auth-actions">
+                        <div class="dropdown lang-box">
+                            <button class="lang-box-btn" data-bs-toggle="dropdown">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 8.37931H11.5M17 8.37931H14.5M11.5 8.37931H14.5M11.5 8.37931V7M14.5 8.37931C13.9725 10.2656 12.8679 12.0487 11.6071 13.6158M8.39286 17C9.41205 16.0628 10.5631 14.9134 11.6071 13.6158M11.6071 13.6158C10.9643 12.8621 10.0643 11.6426 9.80714 11.0909M11.6071 13.6158L13.5357 15.6207">
+                                    </path>
+                                    <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z">
+                                    </path>
+                                </svg>
+                                <span class="text">English</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/en.png" alt="img">
+                                        </div>
+                                        <span class="text">English</span>
+                                    </a>
+                                </li>
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/in.png" alt="img">
+                                        </div>
+                                        <span class="text">Hindi</span>
+                                    </a>
+                                </li>
+                                <li class="lang-box-item">
+                                    <a href="#" class="lang-box-link">
+                                        <div class="thumb">
+                                            <img src="assets/images/language/bn.png" alt="img">
+                                        </div>
+                                        <span class="text">Bangla</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="login.html" class="btn btn--base">
+                           <i class="fa-regular fa-user"></i>
+                            Crate Account
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- ==================== Header End Here ==================== -->
+<main>
+    <!-- ==================== Breadcrumb Start Here ==================== -->
+<section class="breadcrumb py-120">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="breadcrumb__wrapper">
+                    <h2 class="breadcrumb__title"> Registration</h2>
+                    <ul class="breadcrumb__list">
+                        <li class="breadcrumb__item"><a href="index.html" class="breadcrumb__link"> <i class="las la-home"></i> Home</a> </li>
+                        <li class="breadcrumb__item"><i class="fas fa-arrow-right"></i></li>
+                        <li class="breadcrumb__item"> <span class="breadcrumb__item-text"> Registration </span> </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== Breadcrumb End Here ==================== -->
+    <!-- ================================= Account Section Start Here ============================ -->
+    <section class="account py-60">
+        <div class="account-inner">
+            <div class="container">
+                <div class="row gy-4 flex-wrap-reverse">
+                    <div class="col-lg-6  d-lg-block d-none">
+                        <div class="account-thumb">
+                            <img src="assets/images/thumbs/account-register.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="account-form">
+                            <div class="account-form__content mb-4">
+                                <h3 class="account-form__title mb-2"> Sign Up Your Account </h3>
+                                <p class="account-form__desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                    ipsam labore dolore sunt laudantium aperiam.</p>
+                            </div>
+                            <form action="#" method="POST">
+                                <div class="row">
+                                    <div class="col-sm-6 form-group">
+                                        <div class="form--group">
+                                            <label for="name" class="form--label"> Name</label>
+                                            <input type="text" class="form--control" id="name">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6 form-group">
+                                        <div class="form--group">
+                                            <label for="username" class="form--label">User Name</label>
+                                            <input type="text" class="form--control" id="username">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 form-group">
+                                        <div class="form--group">
+                                            <label for="email" class="form--label">Email Address</label>
+                                            <input type="text" class="form--control" id="email">
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6 form-group">
+                                        <label for="your-password" class="form--label">Password</label>
+                                        <div class="position-relative">
+                                            <input id="your-password" type="password" class="form-control form--control" value="Password">
+                                            <span class="password-show-hide fas fa-eye toggle-password fa-eye-slash" id="#your-password"></span>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6 form-group">
+                                        <label for="confirm-password" class="form--label">Confirm Password</label>
+                                        <div class="position-relative">
+                                            <input id="confirm-password" type="password" class="form-control form--control" value="Confirm Password">
+                                            <div class="password-show-hide fas fa-eye toggle-password fa-eye-slash" id="#confirm-password"></div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 form-group">
+                                        <div class="form--check">
+                                            <input class="form-check-input" type="checkbox" value="" id="remember">
+                                            <div class="form-check-label">
+                                                <label class="" for="remember"> I agree with Licences Info,</label>
+                                                <a href="#" class="text--base">Terms of Service</a>
+                                                <label class="" for="remember"> , Privacy Policy </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 form-group">
+                                        <button type="submit" class="btn btn--base w-100">Sign Up</button>
+                                    </div>
+                                    <div class="col-sm-12">
+                                        <div class="have-account text-center">
+                                            <p class="have-account__text">Already Have An Account? <a href="login.html" class="have-account__link text--base">Login Now</a></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================================= Account Section End Here ============================ -->
+</main>
+<!-- Footer -->
+<!-- ==================== Footer Start Here ==================== -->
+<footer class="footer-area">
+    <div class="pb-40 pt-120">
+        <div class="container">
+            <div class="row justify-content-center gy-5">
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item">
+                        <div class="footer-item__logo">
+                            <a href="index.html"> <img src="assets/images/logo/logo.png" alt=""></a>
+                        </div>
+                        <p class="footer-item__desc">
+                            We've crafted a dynamic platform where your time and clicks transform into real rewards.
+                            Whether you're a newcomer looking to dip your toes into the world of online earnings
+                            or an experienced pro seeking.
+                        </p>
+
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h2 class="footer-item__title">Useful Link</h2>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item"><a href="index.html" class="footer-menu__link">Home </a></li>
+                            <li class="footer-menu__item"><a href="about.html" class="footer-menu__link">About Us </a>
+                            </li>
+                            <li class="footer-menu__item"><a href="products.html" class="footer-menu__link">Products
+                                </a></li>
+                            <li class="footer-menu__item"><a href="blog.html" class="footer-menu__link">Blog</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="col-xl-2 col-md-6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h2 class="footer-item__title">Use Case</h2>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a href="contact.html" class="footer-menu__link">Contact</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Privacy Policy</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Terms of Service</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Security Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item newsletter-footer ms-xl-5">
+                        <h2 class="footer-item__title">Subscribe news latter</h2>
+                        <span class="footer-item__desc">Subscribe to our newsletter to receive the latest news and
+                            updates.</span>
+                        <form action="#" class="newsletter-form">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control" placeholder="Search...">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                        <i class="fs-12 mt-2 text--white opacity-75">We respect your privacy. No spam ever.</i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer Top End-->
+    <div class="footer-branding">
+        FLY Book
+    </div>
+    <!-- bottom Footer -->
+    <div class="container">
+        <div class="bottom-footer d-flex flex-wrap gap-4 align-items-center justify-content-between">
+            <p class="bottom-footer-text"> Copyright © 2026. All Rights Reserved By FlyBook</p>
+            <ul class="social-list">
+                <li class="social-list__item"><a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fab fa-facebook-f"></i></a> </li>
+                <li class="social-list__item"><a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fa-brands fa-x-twitter"></i></a></li>
+                <li class="social-list__item"><a href="https://www.linkedin.com" class="social-list__link flex-center">
+                        <i class="fab fa-linkedin-in"></i></a></li>
+                <li class="social-list__item"><a href="https://www.pinterest.com" class="social-list__link flex-center">
+                        <i class="fab fa-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+</footer>
+<!-- ==================== Footer End Here ==================== -->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Slick js -->
+<script src="assets/js/slick.min.js"></script>
+<!-- Odometer js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Viewport js -->
+<script src="assets/js/viewport.jquery.js"></script>
+<!-- Moment js -->
+<script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
+<!-- Date Range Picker js -->
+<script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+
+ <!-- main js -->
+ <script src="assets/js/main.js"></script>
+
+
+</body></html>

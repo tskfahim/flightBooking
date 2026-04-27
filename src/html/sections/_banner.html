@@ -1,0 +1,285 @@
+<!--========================== Banner Section Start ==========================-->
+<section class="banner-section bg-img" data-background-image="assets/images/thumbs/banner-bg.jpg">
+    <div class="container">
+        <div class="row align-items-end">
+            <div class="col-lg-5">
+                <div class="banner-content">
+                    <h1 class="banner-content__title">
+                        Find the Best Flight Deals from 500+ Airlines
+                    </h1>
+                    <ul class="banner-content__list">
+                        <li><a href="#">Compare</a></li>
+                        <li><a href="#">Choose</a></li>
+                        <li><a href="#">Go</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="banner-img">
+                    <img src="assets/images/thumbs/flight.png" alt="Flight">
+                    <div class="banner-tag">
+                        <span>Save $100s on Flight</span>
+                        <span>Book your holiday today</span>
+                        <span>Best price guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flight-search-card mt-80">
+            <div class="flight-tab">
+                <button type="button" class="flight-tab-btn active" data-tab-target="return">Return</button>
+                <button type="button" class="flight-tab-btn" data-tab-target="one-way">One Way</button>
+                <button type="button" class="flight-tab-btn" data-tab-target="multi-city">Multi City</button>
+            </div>
+            <div class="flight-search-card-content">
+                <form action="#" class="flight-search-from">
+                    <div class="flight-search-grid">
+                        <label for="from" class="flight-field flight-location-field">
+                            <span class="flight-field__label">Traveling From</span>
+                            <button class="flight-field-trigger" type="button" data-dropdown-target="from">
+                                <span class="flight-field__icon"><i class="fa-solid fa-plane-departure"></i></span>
+                                <span class="flight-field__content">
+                                    <span class="flight-field__value flight-city">Dhaka</span>
+                                    <span class="flight-field__sub flight-route">DAC | Hazrat Shahjalal International
+                                        Airport</span>
+                                </span>
+                            </button>
+                            <div class="flight-location-dropdown" data-dropdown="from">
+                                <div class="flight-location-search">
+                                    <input type="text" class="flight-airport-search" placeholder="Search....">
+                                </div>
+                                <div class="flight-airport-list">
+                                    <button type="button" class="flight-airport-option" data-city="Dhaka"
+                                        data-code="DAC" data-airport="Hazrat Shahjalal International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Dhaka</span>
+                                            <span class="flight-airport-option__airport">Hazrat Shahjalal International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">DAC</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Cox's Bazar"
+                                        data-code="CXB" data-airport="Cox's Bazar Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Cox's Bazar</span>
+                                            <span class="flight-airport-option__airport">Cox's Bazar Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CXB</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Jessore"
+                                        data-code="JSR" data-airport="Jessore Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Jessore</span>
+                                            <span class="flight-airport-option__airport">Jessore Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">JSR</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Chittagong"
+                                        data-code="CGP" data-airport="Shah Amanat International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Chittagong</span>
+                                            <span class="flight-airport-option__airport">Shah Amanat International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CGP</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Saidpur"
+                                        data-code="SPD" data-airport="Saidpur Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Saidpur</span>
+                                            <span class="flight-airport-option__airport">Saidpur Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">SPD</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Sylhet"
+                                        data-code="ZYL" data-airport="Osmani International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Sylhet</span>
+                                            <span class="flight-airport-option__airport">Osmani International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">ZYL</span>
+                                    </button>
+                                </div>
+                                <p class="flight-airport-empty d-none">No airport found</p>
+                            </div>
+                        </label>
+
+                        <button type="button" class="flight-swap-btn" aria-label="Swap route">
+                            <i class="fa-solid fa-right-left"></i>
+                        </button>
+
+                        <div class="flight-field flight-location-field">
+                            <span class="flight-field__label">Traveling To</span>
+                            <button class="flight-field-trigger" type="button" data-dropdown-target="to">
+                                <span class="flight-field__icon"><i class="fa-solid fa-plane-arrival"></i></span>
+                                <span class="flight-field__content">
+                                    <span class="flight-field__value flight-city">Cox's Bazar</span>
+                                    <span class="flight-field__sub flight-route">CXB | Cox's Bazar Airport</span>
+                                </span>
+                            </button>
+                            <div class="flight-location-dropdown" data-dropdown="to">
+                                <div class="flight-location-search">
+                                    <input type="text" class="flight-airport-search" placeholder="Search....">
+                                </div>
+                                <div class="flight-airport-list">
+                                    <button type="button" class="flight-airport-option" data-city="Cox's Bazar"
+                                        data-code="CXB" data-airport="Cox's Bazar Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Cox's Bazar</span>
+                                            <span class="flight-airport-option__airport">Cox's Bazar Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CXB</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Dhaka"
+                                        data-code="DAC" data-airport="Hazrat Shahjalal International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Dhaka</span>
+                                            <span class="flight-airport-option__airport">Hazrat Shahjalal International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">DAC</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Jessore"
+                                        data-code="JSR" data-airport="Jessore Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Jessore</span>
+                                            <span class="flight-airport-option__airport">Jessore Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">JSR</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Chittagong"
+                                        data-code="CGP" data-airport="Shah Amanat International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Chittagong</span>
+                                            <span class="flight-airport-option__airport">Shah Amanat International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">CGP</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Saidpur"
+                                        data-code="SPD" data-airport="Saidpur Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Saidpur</span>
+                                            <span class="flight-airport-option__airport">Saidpur Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">SPD</span>
+                                    </button>
+                                    <button type="button" class="flight-airport-option" data-city="Sylhet"
+                                        data-code="ZYL" data-airport="Osmani International Airport">
+                                        <span class="flight-airport-option__content">
+                                            <span class="flight-airport-option__city">Sylhet</span>
+                                            <span class="flight-airport-option__airport">Osmani International
+                                                Airport</span>
+                                        </span>
+                                        <span class="flight-airport-option__code">ZYL</span>
+                                    </button>
+                                </div>
+                                <p class="flight-airport-empty d-none">No airport found</p>
+                            </div>
+                        </div>
+
+                        <div class="flight-field flight-field-static flight-date-field">
+                            <span class="flight-field__label">Return Date</span>
+                            <button type="button" class="flight-field-view flight-date-trigger"
+                                aria-label="Open return date calendar">
+                                <span class="flight-field__icon"><i class="fa-regular fa-calendar-days"></i></span>
+                                <span class="flight-field__content flight-date-content" data-date-role="depart">
+                                    <span class="flight-field__value flight-date-value">03 Aug '26</span>
+                                    <span class="flight-field__sub flight-date-day">Monday</span>
+                                </span>
+                                <span class="flight-field__content flight-date-content" data-date-role="return">
+                                    <span class="flight-field__value flight-date-value">08 Aug '26</span>
+                                    <span class="flight-field__sub flight-date-day">Monday</span>
+                                </span>
+                            </button>
+                            <input type="text" class="flight-daterange-input" value="2026-08-03|2026-08-03" readonly>
+                        </div>
+
+                        <div class="flight-field flight-field-static flight-traveler-field">
+                            <span class="flight-field__label">Traveler, Class</span>
+                            <button type="button" class="flight-field-view flight-traveler-trigger"
+                                aria-label="Open traveler and class options">
+                                <span class="flight-field__icon"><i class="fa-regular fa-user"></i></span>
+                                <span class="flight-field__content">
+                                    <span class="flight-field__value flight-traveler-total">1 Traveler</span>
+                                    <span class="flight-field__sub flight-traveler-class-value">Economy</span>
+                                </span>
+                            </button>
+                            <div class="flight-traveler-dropdown">
+                                <div class="flight-traveler-row">
+                                    <div class="flight-traveler-row__info">
+                                        <span class="flight-traveler-row__title">Adult</span>
+                                        <span class="flight-traveler-row__sub">12 years and above</span>
+                                    </div>
+                                    <div class="flight-traveler-stepper">
+                                        <button type="button" class="flight-traveler-stepper__btn"
+                                            data-traveler-role="adult" data-action="decrease"><i
+                                                class="fa-solid fa-minus"></i></button>
+                                        <span class="flight-traveler-stepper__count"
+                                            data-traveler-count="adult">1</span>
+                                        <button type="button" class="flight-traveler-stepper__btn"
+                                            data-traveler-role="adult" data-action="increase"><i
+                                                class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="flight-traveler-row">
+                                    <div class="flight-traveler-row__info">
+                                        <span class="flight-traveler-row__title">Children</span>
+                                        <span class="flight-traveler-row__sub">2-11 years</span>
+                                    </div>
+                                    <div class="flight-traveler-stepper">
+                                        <button type="button" class="flight-traveler-stepper__btn"
+                                            data-traveler-role="children" data-action="decrease"><i
+                                                class="fa-solid fa-minus"></i></button>
+                                        <span class="flight-traveler-stepper__count"
+                                            data-traveler-count="children">0</span>
+                                        <button type="button" class="flight-traveler-stepper__btn"
+                                            data-traveler-role="children" data-action="increase"><i
+                                                class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="flight-traveler-row">
+                                    <div class="flight-traveler-row__info">
+                                        <span class="flight-traveler-row__title">Infant</span>
+                                        <span class="flight-traveler-row__sub">Below 2 years</span>
+                                    </div>
+                                    <div class="flight-traveler-stepper">
+                                        <button type="button" class="flight-traveler-stepper__btn"
+                                            data-traveler-role="infant" data-action="decrease"><i
+                                                class="fa-solid fa-minus"></i></button>
+                                        <span class="flight-traveler-stepper__count"
+                                            data-traveler-count="infant">0</span>
+                                        <button type="button" class="flight-traveler-stepper__btn"
+                                            data-traveler-role="infant" data-action="increase"><i
+                                                class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="flight-traveler-class">
+                                    <span class="flight-traveler-class__title">Class</span>
+                                    <div class="flight-traveler-class__options">
+                                        <label class="flight-traveler-class__option">
+                                            <input type="radio" name="flight-class" value="Economy" checked>
+                                            <span>Economy</span>
+                                        </label>
+                                        <label class="flight-traveler-class__option">
+                                            <input type="radio" name="flight-class" value="Business">
+                                            <span>Business</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flight-search-action">
+                        <button type="button" class="btn btn--base flight-search-btn">
+                            <i class="fa-solid fa-magnifying-glass"></i> Explore Flights
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Banner Section End ==========================-->

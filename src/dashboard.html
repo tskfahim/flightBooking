@@ -1,0 +1,513 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- Slick -->
+  <link rel="stylesheet" href="assets/css/slick.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Date Range Picker -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader-p"></div>
+</div>
+<!--==================== Preloader End ====================-->
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+
+<!-- ==================== Dashboard Start Here ==================== -->
+<div class="dashboard position-relative">
+    <div class="dashboard__inner flex-wrap">
+        <!-- <div class="dashboard__left"> -->
+        <!-- ====================== Sidebar menu Start ========================= -->
+<div class="sidebar-menu flex-between">
+    <div class="sidebar-menu__inner">
+        <span class="sidebar-menu__close d-lg-none d-block"><i class="fas fa-times"></i></span>
+        <!-- Sidebar Logo Start -->
+        <div class="sidebar-logo">
+            <a href="index.html" class="sidebar-logo__link"><img src="assets/images/logo/logo.png" alt=""></a>
+        </div>
+        <!-- Sidebar Logo End -->
+    
+        <!-- ========= Sidebar Menu Start ================ -->
+        <ul class="sidebar-menu-list">
+            
+            <li class="menu-title pt-0">MENU</li>
+            
+            <li class="sidebar-menu-list__item active">
+                <a href="#" class="sidebar-menu-list__link">
+                    <span class="icon"><i class="fas fa-home"></i></span>
+                    <span class="text">Dashboard</span>
+                </a>
+            </li> 
+            
+            <li class="sidebar-menu-list__item">
+                <a href="#" class="sidebar-menu-list__link">
+                    <span class="icon"><i class="fas fa-file-invoice"></i></span>
+                    <span class="text">About</span>
+                </a>
+            </li>
+    
+            <li class="sidebar-menu-list__item">
+                <a href="#" class="sidebar-menu-list__link">
+                    <span class="icon"><i class="fas fa-shopping-cart"></i></span>
+                    <span class="text">Resources</span>
+                </a>
+            </li>
+    
+            <li class="sidebar-menu-list__item has-dropdown">
+                <a href="javascript:void(0)" class="sidebar-menu-list__link">
+                    <span class="icon"><i class="fas fa-globe"></i></span>
+                    <span class="text">Language</span>
+                </a>
+                <div class="sidebar-submenu">
+                    <ul class="sidebar-submenu-list">
+                        <li class="sidebar-submenu-list__item">
+                            <a href="#" class="sidebar-submenu-list__link">
+                                <span class="text">Bangla </span>
+                            </a>
+                        </li>
+                        <li class="sidebar-submenu-list__item">
+                            <a href="#" class="sidebar-submenu-list__link">
+                                <span class="text">English </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </li> 
+    
+            <hr>
+            <li class="menu-title pt-0">SUPPORT</li>
+            <li class="sidebar-menu-list__item">
+                <a href="#" class="sidebar-menu-list__link">
+                    <span class="icon"><i class="fas fa-phone"></i></span>
+                    <span class="text">Contact</span>
+                </a>
+            </li>
+            <li class="sidebar-menu-list__item">
+                <a href="#" class="sidebar-menu-list__link">
+                    <span class="icon"><i class="fas fa-sign-out-alt"></i></span>
+                    <span class="text">Log Out</span>
+                </a>
+            </li>
+        </ul>
+        <!-- ========= Sidebar Menu End ================ -->
+    </div>
+    <!-- ========= User Profile Info Start ================ -->
+    <div class="user-profile">
+        <div class="user-profile-info">
+            <span class="user-profile-info__icon flex-center">
+                <i class="fas fa-user"></i>
+            </span>
+            <div class="user-profile-info__content">
+                <h6 class="user-profile-info__name">John Doe</h6>
+                <p class="user-profile-info__desc">user@gmail.com</p>
+            </div>
+        </div>
+        <button class="user-profile-dots" type="button">
+            <i class="fas fa-angle-down"></i>
+        </button>
+    </div> 
+    <!-- ========= User Profile Info End ================ -->
+</div>
+<!-- ====================== Sidebar menu End ========================= -->
+        <!-- </div> -->
+        <div class="dashboard__right">
+            <!-- Dashboard Header Start -->
+            <div class="dashboard-header">
+                <div class="dashboard-header__inner flex-between">
+                    <div class="dashboard-header__left">
+                        <h4 class="dashboard-header__grettings mb-0">Hello! John Doe </h4>
+                    </div>
+                    <div class="dashboard-header__right flex-align">
+                        <a href="#" class="bd-btn support"> <span class="icon"><i class="fas fa-headset"></i></span>
+                            Support</a>
+                        <a href="#" class="bd-btn logout"> <span class="icon"><i class="fas fa-sign-out-alt"></i></span>
+                            Logout</a>
+                        <div class="user-info">
+                            <button class="user-info__button flex-align">
+                                <span class="user-info__thumb">
+                                    <img src="assets/images/thumbs/user-profile.png" class="fit-image" alt="">
+                                </span>
+                            </button>
+                            <ul class="user-info-dropdown">
+                                <li class="user-info-dropdown__item"><a class="user-info-dropdown__link" href="#">
+                                        <span class="icon"><i class="far fa-user-circle"></i></span>
+                                        <span class="text">My Profile</span>
+                                    </a></li>
+                                <li class="user-info-dropdown__item"><a class="user-info-dropdown__link" href="#">
+                                        <span class="icon"><i class="fas fa-cog"></i></span>
+                                        <span class="text">Settings</span>
+                                    </a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Dashboard Header End -->
+
+            <!-- Dashboard Body End -->
+            <div class="dashboard-body">
+                <div class="dashboard-body__bar d-lg-none d-block">
+                    <span class="dashboard-body__bar-icon"><i class="fas fa-bars"></i></span>
+                </div>
+
+                <!-- Alert Start -->
+                <div class="alert-item-wrapper">
+                    <div class="alert-item mb-4">
+                        <div class="alert flex-align alert--success" role="alert">
+                            <span class="alert__icon"><i class="lar la-check-circle"></i></span>
+                            <div class="alert__content">
+                                <span class="alert__title fs-16">Payment Success</span>
+                                <p class="alert__desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                                    Voluptatum, et. Fugit saepe aliquam quisquam consequatur.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="alert-item mb-4">
+                        <div class="alert flex-align alert--danger" role="alert">
+                            <span class="alert__icon"><i class="las la-exclamation-circle"></i></span>
+                            <div class="alert__content">
+                                <span class="alert__title fs-16">Envato Subscription Expired</span>
+                                <p class="alert__desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                                    Voluptatum, et. Fugit saepe aliquam quisquam consequatur.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Alert End -->
+
+                <div class="row gy-4 justify-content-center">
+                    <div class="col-12">
+                        <!-- Dashboard Card Start -->
+                        <div class="row gy-4 justify-content-center dashboard-widget-wrapper">
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">Envato Purchase</span>
+                                        <h4 class="dashboard-widget__number">07</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">Transaction</span>
+                                        <h4 class="dashboard-widget__number">556</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">Deposit</span>
+                                        <h4 class="dashboard-widget__number">50</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">Marketing Order</span>
+                                        <h4 class="dashboard-widget__number">25</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">invoice</span>
+                                        <h4 class="dashboard-widget__number">52</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">Domain</span>
+                                        <h4 class="dashboard-widget__number">65</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">Hosting</span>
+                                        <h4 class="dashboard-widget__number">45</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-3 col-xl-4 col-lg-6 col-md-4 col-sm-6 col-xsm-6">
+                                <div class="dashboard-widget flex-align">
+                                    <div class="dashboard-widget__icon flex-center">
+                                        <i class="far fa-user"></i>
+                                    </div>
+                                    <div class="dashboard-widget__content">
+                                        <span class="dashboard-widget__text">Hosting</span>
+                                        <h4 class="dashboard-widget__number">45</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Dashboard Card End -->
+                    </div>
+                </div>
+
+                <div class="dashboard-table mt-5">
+                    <div class="custom--card card">
+                        <div class="card-header">
+                            <h5 class="card-header__title mb-0 text-dark">Dashboard Table</h5>
+                        </div>
+                        <div class="card-body">
+                            
+<div class="py-120">
+    <div class="container">
+        <table class="table table--responsive--lg">
+            <thead>
+                <tr>
+                    <th>Invoice No</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Invoice No">#95954</td>
+                    <td data-label="Customer">
+                        <div class="customer flex-align">
+                            <div class="customer__thumb">
+                                <img src="assets/images/thumbs/team-03.jpg" class="fit-image" alt="">
+                            </div>
+                            <div class="customer__content">
+                                <h6 class="customer__name">Tomaslau</h6>
+                            </div>
+                        </div>
+                    </td>
+                    <td data-label="Date">01-Jan-2023</td>
+                    <td data-label="Total Click">45745</td>
+                    <td data-label="Status"><span class="badge badge--success"> Completed </span></td>
+                    <td data-label="Action">
+                        <div class="action-buttons">
+                            <button type="button" class="action-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                            <button type="button" class="action-btn delete-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Invoice No">#95954</td>
+                    <td data-label="Customer">
+                        <div class="customer flex-align">
+                            <div class="customer__thumb">
+                                <img src="assets/images/thumbs/team-01.jpg" class="fit-image" alt="">
+                            </div>
+                            <div class="customer__content">
+                                <h6 class="customer__name">Erwin E. Brown</h6>
+                            </div>
+                        </div>
+                    </td>
+                    <td data-label="Date">01-Jan-2023</td>
+                    <td data-label="Total Click">4747</td>
+                    <td data-label="Status"><span class="badge badge--primary"> Done </span></td>
+                    <td data-label="Action">
+                        <div class="action-buttons">
+                             <button type="button" class="action-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                            <button type="button" class="action-btn delete-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Invoice No">#95954</td>
+                    <td data-label="Customer">
+                        <div class="customer flex-align">
+                            <div class="customer__thumb">
+                                <img src="assets/images/thumbs/team-02.jpg" class="fit-image" alt="">
+                            </div>
+                            <div class="customer__content">
+                                <h6 class="customer__name">Margeret V. Ligon</h6>
+                            </div>
+                        </div>
+                    </td>
+                    <td data-label="Date">01-Jan-2023</td>
+                    <td data-label="Total Click">5744</td>
+                    <td data-label="Status"><span class="badge badge--success"> Approved </span></td>
+                    <td data-label="Action">
+                        <div class="action-buttons">
+                             <button type="button" class="action-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                            <button type="button" class="action-btn delete-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Invoice No">#95954</td>
+                    <td data-label="Customer">
+                        <div class="customer flex-align">
+                            <div class="customer__thumb">
+                                <img src="assets/images/thumbs/team-03.jpg" class="fit-image" alt="">
+                            </div>
+                            <div class="customer__content">
+                                <h6 class="customer__name">Jose D. Delacruz</h6>
+                            </div>
+                        </div>
+                    </td>
+                    <td data-label="Date">01-Jan-2023</td>
+                    <td data-label="Total Click">59853</td>
+                    <td data-label="Status"><span class="badge badge--info"> Completed </span></td>
+                    <td data-label="Action">
+                        <div class="action-buttons">
+                             <button type="button" class="action-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                            <button type="button" class="action-btn delete-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Invoice No">#95954</td>
+                    <td data-label="Customer">
+                        <div class="customer flex-align">
+                            <div class="customer__thumb">
+                                <img src="assets/images/thumbs/team-01.jpg" class="fit-image" alt="">
+                            </div>
+                            <div class="customer__content">
+                                <h6 class="customer__name">Luke J. Sain</h6>
+                            </div>
+                        </div>
+                    </td>
+                    <td data-label="Date">01-Jan-2023</td>
+                    <td data-label="Total Click">383455</td>
+                    <td data-label="Status"><span class="badge badge--warning"> Completed </span></td>
+                    <td data-label="Action">
+                        <div class="action-buttons">
+                             <button type="button" class="action-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                            <button type="button" class="action-btn delete-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Invoice No">#95954</td>
+                    <td data-label="Customer">
+                        <div class="customer flex-align">
+                            <div class="customer__thumb">
+                                <img src="assets/images/thumbs/team-02.jpg" class="fit-image" alt="">
+                            </div>
+                            <div class="customer__content">
+                                <h6 class="customer__name">Jamal Burnett</h6>
+                            </div>
+                        </div>
+                    </td>
+                    <td data-label="Date">01-Jan-2023</td>
+                    <td data-label="Total Click">284234</td>
+                    <td data-label="Status"><span class="badge badge--secondary"> Completed </span></td>
+                    <td data-label="Action">
+                        <div class="action-buttons">
+                             <button type="button" class="action-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                            <button type="button" class="action-btn delete-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td data-label="Invoice No">#95954</td>
+                    <td data-label="Customer">
+                        <div class="customer flex-align">
+                            <div class="customer__thumb">
+                                <img src="assets/images/thumbs/team-03.jpg" class="fit-image" alt="">
+                            </div>
+                            <div class="customer__content">
+                                <h6 class="customer__name">Jamal Burnett</h6>
+                            </div>
+                        </div>
+                    </td>
+                    <td data-label="Date">01-Jan-2023</td>
+                    <td data-label="Total Click">8953</td>
+                    <td data-label="Status"><span class="badge badge--danger"> Cancel </span></td>
+                    <td data-label="Action">
+                        <div class="action-buttons">
+                            <button type="button" class="action-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                            <button type="button" class="action-btn delete-btn" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Dashboard Body End -->
+        </div>
+    </div>
+</div>
+<!-- ==================== Dashboard End Here ==================== -->
+<!-- Footer -->
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Slick js -->
+<script src="assets/js/slick.min.js"></script>
+<!-- Odometer js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Viewport js -->
+<script src="assets/js/viewport.jquery.js"></script>
+<!-- Moment js -->
+<script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
+<!-- Date Range Picker js -->
+<script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+
+ <!-- main js -->
+ <script src="assets/js/main.js"></script>
+
+
+</body></html>
